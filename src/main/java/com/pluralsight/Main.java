@@ -15,8 +15,11 @@ public class Main {
             System.out.println("\n====HomeScreen===");
             System.out.println("1) New Order");
             System.out.println("0) Exit the application");
+            System.out.print("Please choose a option: ");
 
-            switch (myscanner){
+            String choice = myscanner.nextLine().toUpperCase();
+
+            switch (choice){
                 case "1":
                     orderScreen();
                     break;
@@ -25,6 +28,10 @@ public class Main {
                     break;
             }
         }while (running);
+    }
+
+    private static void orderScreen() {
+
     }
 }
 
