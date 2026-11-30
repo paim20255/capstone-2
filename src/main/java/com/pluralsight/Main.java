@@ -13,6 +13,17 @@ public class Main {
 
         do {
             System.out.println("\n====HomeScreen===");
+            System.out.println("1) New Order");
+            System.out.println("0) Exit the application");
+
+            switch (myscanner){
+                case "1":
+                    orderScreen();
+                    break;
+                case "0":
+                    running = false;
+                    break;
+            }
         }while (running);
     }
 }
