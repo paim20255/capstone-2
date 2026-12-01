@@ -26,6 +26,8 @@ public class Main {
                 case "0":
                     running = false;
                     break;
+                default:
+                    System.out.println("Invalid try again.");
             }
         }while (running);
     }
