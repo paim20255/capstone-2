@@ -4,7 +4,8 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        homeScreen();    }
+        homeScreen();
+    }
 
     private static void homeScreen() {
         Scanner myscanner = new Scanner(System.in);
@@ -33,6 +34,43 @@ public class Main {
     }
 
     private static void orderScreen() {
+        Scanner myScanner = new Scanner(System.in);
+        Order order = new Order();
+        boolean running = true;
+
+        do {
+            System.out.println("\n===OrderScreen===");
+            System.out.println("1) Add Pizza");
+            System.out.println("2) Add Drink");
+            System.out.println("3) Add Garlic Knots");
+            System.out.println("4) Checkout");
+            System.out.println("0) Cancel Order");
+            System.out.print("Please choose an option: ");
+
+            String option = myScanner.nextLine();
+
+            switch (option) {
+                case "1":
+                   addPizza();
+                    break;
+                case "2":
+                    break;
+                case "3":
+                    break;
+                case "4":
+                    checkout();
+                    break;
+                case "0":
+                    running = false;
+            }
+        } while (running);
+
+    }
+
+    private static void addPizza() {
+    }
+
+    private static void checkout() {
 
     }
 }
