@@ -2,10 +2,13 @@ package com.pluralsight;
 
 public class Drink implements MenuItem {
     private Drinksize size;
+    private String flavor;
 
-    public Drink(Drinksize size) {
+    public Drink(Drinksize size, String flavor) {
         this.size = size;
+        this.flavor = flavor;
     }
+
 
     @Override
     public double getPrice() {
@@ -23,4 +26,7 @@ public class Drink implements MenuItem {
         return size;
     }
 
+    public String getFlavor() {
+        return flavor;
+    }
 }
