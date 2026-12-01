@@ -4,12 +4,11 @@ import java.awt.*;
 import java.util.ArrayList;
 
 public class Order {
-    private ArrayList<MenuItem> arrayList;
+    private ArrayList<MenuItem> items;
 
-    public ArrayList<MenuItem> items = new ArrayList<>();
-
-    public void addPizza() {
-
+    public Order() {
+        this.items = new ArrayList<>();
     }
+
 
 }
