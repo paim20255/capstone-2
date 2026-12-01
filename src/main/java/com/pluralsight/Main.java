@@ -1,11 +1,16 @@
 package com.pluralsight;
 
+import java.util.ArrayList;
 import java.util.Scanner;
+
+import static javax.swing.text.StyleConstants.Size;
 
 public class Main {
     public static void main(String[] args) {
         homeScreen();
-        Order order = new Order();
+       // Order order = new Order();
+       // Drink d = new Drink(Drinksize.MEDIUM);
+     //   System.out.println(d.getPrice());
     }
 
     private static void homeScreen() {
@@ -55,6 +60,7 @@ public class Main {
                    addPizza();
                     break;
                 case "2":
+                    addDrink();
                     break;
                 case "3":
                     break;
@@ -67,6 +73,30 @@ public class Main {
                     System.out.println("\nPlease choose 1 through 0! ");
             }
         } while (running);
+
+    }
+
+    private static void addDrink() {
+        Order order = new Order();
+        Scanner myscanner = new Scanner(System.in);
+
+        System.out.print("Pick a size for your drink(Small/Medium/Large): ");
+
+         String choice = myscanner.nextLine().toUpperCase();
+
+        try {
+
+            Drinksize selectedSize = Drinksize.valueOf(choice);
+
+            Drink drink = new Drink(selectedSize);
+
+            order.addDrink(drink);
+            System.out.println(order.getTotal());
+
+        } catch (IllegalArgumentException e) {
+            System.out.println("Invalid size entered. Please choose Small, Medium, or Large.");
+        }
+
 
     }
 
