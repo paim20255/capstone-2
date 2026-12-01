@@ -5,6 +5,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         homeScreen();
+        Order order = new Order();
     }
 
     private static void homeScreen() {
@@ -35,7 +36,6 @@ public class Main {
 
     private static void orderScreen() {
         Scanner myScanner = new Scanner(System.in);
-        Order order = new Order();
 
         boolean running = true;
 
@@ -63,6 +63,8 @@ public class Main {
                     break;
                 case "0":
                     running = false;
+                default:
+                    System.out.println("\nPlease choose 1 through 0! ");
             }
         } while (running);
 
