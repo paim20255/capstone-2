@@ -17,7 +17,7 @@ public class Main {
             System.out.println("0) Exit the application");
             System.out.print("Please choose a option: ");
 
-            String choice = myscanner.nextLine().toUpperCase();
+           String choice = myscanner.nextLine();
 
             switch (choice){
                 case "1":
@@ -27,7 +27,7 @@ public class Main {
                     running = false;
                     break;
                 default:
-                    System.out.println("Invalid try again.");
+                    System.out.println("Invalid, pick 1 or 0.");
             }
         }while (running);
     }
