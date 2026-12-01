@@ -63,6 +63,7 @@ public class Main {
                     addDrink();
                     break;
                 case "3":
+                    addGarlicKnots();
                     break;
                 case "4":
                     checkout();
@@ -74,6 +75,9 @@ public class Main {
             }
         } while (running);
 
+    }
+
+    private static void addGarlicKnots() {
     }
 
     private static void addDrink() {
