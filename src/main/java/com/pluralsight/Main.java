@@ -8,9 +8,6 @@ import static javax.swing.text.StyleConstants.Size;
 public class Main {
     public static void main(String[] args) {
         homeScreen();
-       // Order order = new Order();
-       // Drink d = new Drink(Drinksize.MEDIUM);
-     //   System.out.println(d.getPrice());
     }
 
     private static void homeScreen() {
