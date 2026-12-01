@@ -81,17 +81,22 @@ public class Main {
         Scanner myscanner = new Scanner(System.in);
 
         System.out.print("Pick a size for your drink(Small/Medium/Large): ");
+        String choice = myscanner.nextLine().toUpperCase();
 
-         String choice = myscanner.nextLine().toUpperCase();
+        System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
+        String c1 = myscanner.nextLine().toUpperCase();
 
         try {
 
             Drinksize selectedSize = Drinksize.valueOf(choice);
 
-            Drink drink = new Drink(selectedSize);
+            Drink drink = new Drink(selectedSize, c1);
 
             order.addDrink(drink);
-            System.out.println(order.getTotal());
+            System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
+
+            System.out.println("Total Price: $" + order.getTotal());
+
 
         } catch (IllegalArgumentException e) {
             System.out.println("Invalid size entered. Please choose Small, Medium, or Large.");
