@@ -36,6 +36,7 @@ public class Main {
     private static void orderScreen() {
         Scanner myScanner = new Scanner(System.in);
         Order order = new Order();
+
         boolean running = true;
 
         do {
