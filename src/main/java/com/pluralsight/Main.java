@@ -105,7 +105,6 @@ public class Main {
         String c1 = myscanner.nextLine().toUpperCase();
 
         try {
-
             Drinksize selectedSize = Drinksize.valueOf(choice);
 
             Drink drink = new Drink(selectedSize, c1);
