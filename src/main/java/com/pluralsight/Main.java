@@ -81,8 +81,14 @@ public class Main {
         System.out.print("Would you like to order garlic knots? ");
         String option = myscanner.nextLine().toUpperCase();
 
-        GarlicKnots garlicKnots = new GarlicKnots();
-        order.addGarlicKnots(garlicKnots);
+
+        if (option.equals("YES") || option.equals("Y")) {
+            GarlicKnots garlicKnots = new GarlicKnots();
+            order.addGarlicKnots(garlicKnots);
+        }
+        else {
+            System.out.println("Garlic knots not added.");
+        }
 
         System.out.println("Total price: " + order.getTotal());
     }
