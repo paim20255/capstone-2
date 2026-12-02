@@ -1,10 +1,10 @@
 package com.pluralsight;
 
 public class Drink implements MenuItem {
-    private Drinksize size;
+    private Size size;
     private String flavor;
 
-    public Drink(Drinksize size, String flavor) {
+    public Drink(Size size, String flavor) {
         this.size = size;
         this.flavor = flavor;
     }
@@ -12,17 +12,17 @@ public class Drink implements MenuItem {
 
     @Override
     public double getPrice() {
-        if (size == Drinksize.SMALL) {
+        if (size == Size.SMALL) {
             return 2.00;
-        } else if (size == Drinksize.MEDIUM) {
+        } else if (size == Size.MEDIUM) {
             return 2.50;
-        } else if (size == Drinksize.LARGE) {
+        } else if (size == Size.LARGE) {
             return 3.00;
         }
         return 0;
     }
 
-    public Drinksize getSize() {
+    public Size getSize() {
         return size;
     }
 
