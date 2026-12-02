@@ -83,7 +83,7 @@ public class Main {
         String option = myscanner.nextLine().toUpperCase();
 
 
-        if (option.equals("YES") || option.equals("Y")) {
+        if (option.equals("YES")) {
             GarlicKnots garlicKnots = new GarlicKnots();
             order.addGarlicKnots(garlicKnots);
         }
