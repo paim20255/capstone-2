@@ -10,6 +10,10 @@ public class Pizza implements MenuItem{
         this.size = size;
     }
 
+    public void addRegularTopping(RegularTopping regularToppings) {
+        this.regularToppings.add(regularToppings);
+    }
+
     @Override
     public double getPrice() {
         double total = 0;
