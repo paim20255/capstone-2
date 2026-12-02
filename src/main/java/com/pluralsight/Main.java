@@ -67,6 +67,7 @@ public class Main {
                     break;
                 case "0":
                     running = false;
+                    break;
                 default:
                     System.out.println("\nPlease choose 1 through 0! ");
             }
