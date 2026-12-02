@@ -10,16 +10,15 @@ public class Pizza implements MenuItem{
         this.size = size;
     }
 
-
     @Override
     public double getPrice() {
         double total = 0;
         if (this.size == Size.SMALL) {
-            total = 8.50;
+            total += 8.50;
         } else if (this.size == Size.MEDIUM) {
-            total = 12.0;
+            total += 12.0;
         } else if (this.size == Size.LARGE) {
-            total = 16.50;
+            total += 16.50;
         }
         return total;
     }

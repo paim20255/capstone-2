@@ -91,7 +91,7 @@ public class Main {
             System.out.println("Garlic knots not added.");
         }
 
-        System.out.println("Total price: " + order.getTotal());
+        System.out.println("Total price: $" + order.getTotal());
     }
 
     private static void addDrink() {
@@ -124,6 +124,12 @@ public class Main {
     }
 
     private static void addPizza() {
+        Order order = new Order();
+
+        Pizza pizza = new Pizza(com.pluralsight.Size.LARGE);
+
+        order.addPizza(pizza);
+        System.out.println(order.getTotal());
     }
 
     private static void checkout() {
