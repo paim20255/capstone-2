@@ -75,6 +75,16 @@ public class Main {
     }
 
     private static void addGarlicKnots() {
+        Order order = new Order();
+        Scanner myscanner = new Scanner(System.in);
+
+        System.out.print("Would you like to order garlic knots? ");
+        String option = myscanner.nextLine().toUpperCase();
+
+        GarlicKnots garlicKnots = new GarlicKnots();
+        order.addGarlicKnots(garlicKnots);
+
+        System.out.println("Total price: " + order.getTotal());
     }
 
     private static void addDrink() {

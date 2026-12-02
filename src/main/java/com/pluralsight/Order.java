@@ -18,6 +18,9 @@ public class Order {
             total += drink.getPrice();
 
         }
+        for (GarlicKnots garlicKnots : this.garlicKnots) {
+            total += garlicKnots.getPrice();
+        }
         return total;
     }
 
