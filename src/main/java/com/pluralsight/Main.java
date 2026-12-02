@@ -21,9 +21,9 @@ public class Main {
             System.out.println("0) Exit the application");
             System.out.print("Please choose a option: ");
 
-           String choice = myscanner.nextLine();
+            String choice = myscanner.nextLine();
 
-            switch (choice){
+            switch (choice) {
                 case "1":
                     orderScreen();
                     break;
@@ -33,7 +33,7 @@ public class Main {
                 default:
                     System.out.println("Invalid, pick 1 or 0.");
             }
-        }while (running);
+        } while (running);
     }
 
     private static void orderScreen() {
@@ -54,7 +54,7 @@ public class Main {
 
             switch (option) {
                 case "1":
-                   addPizza();
+                    addPizza();
                     break;
                 case "2":
                     addDrink();
@@ -86,8 +86,7 @@ public class Main {
         if (option.equals("YES")) {
             GarlicKnots garlicKnots = new GarlicKnots();
             order.addGarlicKnots(garlicKnots);
-        }
-        else {
+        } else {
             System.out.println("Garlic knots not added.");
         }
 
@@ -98,27 +97,58 @@ public class Main {
         Order order = new Order();
         Scanner myscanner = new Scanner(System.in);
 
-        System.out.print("Pick a size for your drink(Small/Medium/Large): ");
-        String choice = myscanner.nextLine().toUpperCase();
+        boolean running = true;
 
-        System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
-        String c1 = myscanner.nextLine().toUpperCase();
+        do {
+            System.out.println("\nPick a size for your drink:");
+            System.out.println("1) Small");
+            System.out.println("2) Medium");
+            System.out.println("3) Large");
+            System.out.println("X) Exit");
+            System.out.print("Choose an option: ");
+            String choice = myscanner.nextLine().toUpperCase();
 
-        try {
-            Size selectedSize = com.pluralsight.Size.valueOf(choice);
+            switch (choice) {
+                case "1":
+                    System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
+                    String flavor = myscanner.nextLine().toUpperCase();
 
-            Drink drink = new Drink(selectedSize, c1);
+                    if (flavor.equals("Coke") || flavor.equals("Sprite") || flavor.equals("DP")) {
+                        Drink drink = new Drink(com.pluralsight.Size.SMALL, flavor);
+                        order.addDrink(drink);
 
-            order.addDrink(drink);
-            System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
+                        System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
+                        System.out.println("Total Price: $" + order.getTotal());
+                    } else {
+                        System.err.println("Invalid flavor. Please choose Coke, Sprite or DP!");
+                    }
+                    break;
+                case "2":
+                    break;
+                case "3":
+                    break;
+                case "X":
+                    running = false;
+                    break;
+                default:
+                    System.err.println("Invalid size entered. Please choose (1)Small, (2)Medium, or (3)Large.");
 
-            System.out.println("Total Price: $" + order.getTotal());
+            }
+
+        } while (running);
+
+        //  System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
+        //  String c1 = myscanner.nextLine().toUpperCase();
 
 
-        } catch (IllegalArgumentException e) {
-            System.err.println("Invalid size entered. Please choose Small, Medium, or Large.");
-            System.err.println("Please choose a flavor drink!");
-        }
+        // Size selectedSize = com.pluralsight.Size.valueOf(choice);
+
+        // Drink drink = new Drink();
+
+        // order.addDrink(drink);
+        //  System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
+
+        //  System.out.println("Total Price: $" + order.getTotal());
 
 
     }
