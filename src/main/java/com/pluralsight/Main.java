@@ -116,7 +116,8 @@ public class Main {
 
 
         } catch (IllegalArgumentException e) {
-            System.out.println("Invalid size entered. Please choose Small, Medium, or Large.");
+            System.err.println("Invalid size entered. Please choose Small, Medium, or Large.");
+            System.err.println("Please choose a flavor drink!");
         }
 
 
