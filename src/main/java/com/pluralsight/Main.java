@@ -163,12 +163,40 @@ public class Main {
     }
 
     private static void addPizza() {
-        Order order = new Order();
+       Order order = new Order();
+        Scanner myscanner = new Scanner(System.in);
+
+        boolean running = true;
+
+        do {
+            System.out.println("\n***PIZZA SCREEN***");
+            System.out.println("1) Select the crust type");
+            System.out.println("2) Pizza Size");
+            System.out.println("3) Pizza Topping");
+
+            String input = myscanner.nextLine().toUpperCase();
+
+            switch (input) {
+                case "1":
+                    break;
+                case "2":
+                    break;
+                case "3":
+                    break;
+                default:
+                    System.err.println("Not an option please choose 1 through 3!!");
+            }
+        } while (running);
+
+
 
         Pizza pizza = new Pizza(com.pluralsight.Size.LARGE);
-
         order.addPizza(pizza);
-        System.out.println(order.getTotal());
+
+      //  order.addPizza(pizza);
+      //  System.out.println(order.getTotal());
+
+
     }
 
     private static void checkout() {
