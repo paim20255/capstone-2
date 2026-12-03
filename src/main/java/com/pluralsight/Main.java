@@ -1,6 +1,7 @@
 package com.pluralsight;
 
 import java.util.ArrayList;
+import java.util.Locale;
 import java.util.Scanner;
 
 import static javax.swing.text.StyleConstants.Size;
@@ -113,7 +114,7 @@ public class Main {
                     System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
                     String flavor = myscanner.nextLine().toUpperCase();
 
-                    if (flavor.equals("Coke") || flavor.equals("Sprite") || flavor.equals("DP")) {
+                    if (flavor.equals("COKE") || flavor.equals("SPRITE") || flavor.equals("DP")) {
                         Drink drink = new Drink(com.pluralsight.Size.SMALL, flavor);
                         order.addDrink(drink);
 
@@ -124,32 +125,40 @@ public class Main {
                     }
                     break;
                 case "2":
+                    System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
+                    String flavor1 = myscanner.nextLine().toUpperCase();
+
+                    if (flavor1.equals("COKE") || flavor1.equals("SPRITE") || flavor1.equals("DP")) {
+                        Drink drink = new Drink(com.pluralsight.Size.MEDIUM, flavor1);
+                        order.addDrink(drink);
+
+                        System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
+                        System.out.println("Total Price: $" + order.getTotal());
+                    } else {
+                        System.err.println("Invalid flavor. Please choose Coke, Sprite or DP!");
+                    }
                     break;
                 case "3":
+                    System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
+                    String flavor2 = myscanner.nextLine().toUpperCase();
+
+                    if (flavor2.equals("COKE") || flavor2.equals("SPRITE") || flavor2.equals("DP")) {
+                        Drink drink = new Drink(com.pluralsight.Size.LARGE, flavor2);
+                        order.addDrink(drink);
+
+                        System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
+                        System.out.println("Total Price: $" + order.getTotal());
+                    } else {
+                        System.err.println("Invalid flavor. Please choose Coke, Sprite or DP!");
+                    }
                     break;
                 case "X":
                     running = false;
                     break;
                 default:
                     System.err.println("Invalid size entered. Please choose (1)Small, (2)Medium, or (3)Large.");
-
             }
-
         } while (running);
-
-        //  System.out.print("Pick a flavor drink(Coke/Sprite/DP): ");
-        //  String c1 = myscanner.nextLine().toUpperCase();
-
-
-        // Size selectedSize = com.pluralsight.Size.valueOf(choice);
-
-        // Drink drink = new Drink();
-
-        // order.addDrink(drink);
-        //  System.out.println("Added: " + drink.getSize() + " " + drink.getFlavor());
-
-        //  System.out.println("Total Price: $" + order.getTotal());
-
 
     }
 
