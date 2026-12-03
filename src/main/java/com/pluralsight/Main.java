@@ -155,6 +155,7 @@ public class Main {
                 case "X":
                     running = false;
                     break;
+
                 default:
                     System.err.println("Invalid size entered. Please choose (1)Small, (2)Medium, or (3)Large.");
             }
@@ -163,16 +164,17 @@ public class Main {
     }
 
     private static void addPizza() {
-       Order order = new Order();
         Scanner myscanner = new Scanner(System.in);
 
         boolean running = true;
 
         do {
             System.out.println("\n***PIZZA SCREEN***");
-            System.out.println("1) Select the crust type");
-            System.out.println("2) Pizza Size");
+            System.out.println("1) Pizza Size");
+            System.out.println("2) Select the crust type");
             System.out.println("3) Pizza Topping");
+            System.out.println("0) Back");
+            System.out.print("Pick an option: ");
 
             String input = myscanner.nextLine().toUpperCase();
 
@@ -180,8 +182,12 @@ public class Main {
                 case "1":
                     break;
                 case "2":
+                    pizzaSize();
                     break;
                 case "3":
+                    break;
+                case "0":
+                    running = false;
                     break;
                 default:
                     System.err.println("Not an option please choose 1 through 3!!");
@@ -190,11 +196,19 @@ public class Main {
 
 
 
-        Pizza pizza = new Pizza(com.pluralsight.Size.LARGE);
-        order.addPizza(pizza);
+      //  Pizza pizza = new Pizza(com.pluralsight.Size.LARGE);
+      //  order.addPizza(pizza);
 
       //  order.addPizza(pizza);
       //  System.out.println(order.getTotal());
+
+
+    }
+
+    private static void pizzaSize() {
+
+
+
 
 
     }
