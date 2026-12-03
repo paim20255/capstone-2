@@ -171,7 +171,7 @@ public class Main {
         do {
             System.out.println("\n***PIZZA SCREEN***");
             System.out.println("1) Pizza Size");
-            System.out.println("2) Select the crust type");
+            System.out.println("2) Crust type");
             System.out.println("3) Pizza Topping");
             System.out.println("0) Back");
             System.out.print("Pick an option: ");
