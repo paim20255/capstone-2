@@ -173,7 +173,7 @@ public class Main {
             System.out.println("1) Pizza Size");
             System.out.println("2) Crust type");
             System.out.println("3) Pizza Topping");
-            System.out.println("0) Back");
+            System.out.println("0) Back To Order Screen");
             System.out.print("Pick an option: ");
 
             String input = myscanner.nextLine().toUpperCase();
@@ -183,6 +183,7 @@ public class Main {
                     pizzaSize();
                     break;
                 case "2":
+                    pizzaCrust();
                     break;
                 case "3":
                     break;
@@ -205,6 +206,9 @@ public class Main {
 
     }
 
+    private static void pizzaCrust() {
+    }
+
     private static void pizzaSize() {
         Order order = new Order();
         Scanner myscanner = new Scanner(System.in);
@@ -212,11 +216,11 @@ public class Main {
         boolean running = true;
 
         do {
-            System.out.println("\n***PizzaSize***");
+            System.out.println("\n***PIZZA SIZE***");
             System.out.println("1) Small Pie--- $8.50");
             System.out.println("2) Medium Pie--- $12.0");
             System.out.println("3) Large Pie--- $16.50");
-            System.out.println("0) Back");
+            System.out.println("0) Back To Pizza Screen");
             System.out.print("Select Your Pie Size! : ");
 
             String pick = myscanner.nextLine().toUpperCase();
