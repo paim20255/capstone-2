@@ -227,6 +227,8 @@ public class Main {
                     order.addPizza(pizzaSize);
                     System.out.println("Added To Order: " + pizzaSize.getSize() + " " +pizzaSize.getPrice());
                     break;
+                case "2":
+                    Pizza pizzaSize1 = new Pizza(com.pluralsight.Size.MEDIUM);
             }
         } while (running);
 
