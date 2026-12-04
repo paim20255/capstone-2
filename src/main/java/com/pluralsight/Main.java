@@ -207,6 +207,50 @@ public class Main {
     }
 
     private static void pizzaCrust() {
+        Scanner myscanner = new Scanner(System.in);
+
+        boolean running = true;
+
+        do {
+            System.out.println("\n***CRUST SCREEN***");
+            System.out.println("1) Thin");
+            System.out.println("2) Regular");
+            System.out.println("3) Thick");
+            System.out.println("4) Cauliflower");
+            System.out.println("0) Back");
+            System.out.print("Select a crust type: ");
+
+            String type = myscanner.nextLine().toUpperCase();
+
+            switch (type) {
+                case "1":
+                    Crust thin = Crust.THIN;
+                    System.out.println("Crust type is added: " + thin);
+                    break;
+                case "2":
+                    Crust regular = Crust.REGULAR;
+                    System.out.println("Crust type is added: " + regular);
+                    break;
+                case "3":
+                    Crust thick = Crust.THICK;
+                    System.out.println("Crust type is added: " + thick);
+                    break;
+                case "4":
+                    Crust cauli = Crust.CAULIFLOWER;
+                    System.out.println("Crust type is added: " + cauli);
+                    break;
+                case "0":
+                    running = false;
+                    break;
+                default:
+                    System.err.println("Pick a Crust Type!");
+            }
+        }while (running);
+
+
+
+
+
     }
 
     private static void pizzaSize() {

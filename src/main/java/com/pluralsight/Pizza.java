@@ -5,6 +5,7 @@ import java.util.ArrayList;
 public class Pizza implements MenuItem{
     private Size size;
     private ArrayList<RegularTopping> regularToppings;
+    private Crust crust;
 
     public Pizza(Size size) {
         this.size = size;
@@ -30,5 +31,9 @@ public class Pizza implements MenuItem{
             total += 16.50;
         }
         return total;
+    }
+
+    public Crust getCrust() {
+        return crust;
     }
 }
