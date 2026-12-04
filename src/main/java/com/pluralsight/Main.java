@@ -180,9 +180,9 @@ public class Main {
 
             switch (input) {
                 case "1":
+                    pizzaSize();
                     break;
                 case "2":
-                    pizzaSize();
                     break;
                 case "3":
                     break;
@@ -206,6 +206,31 @@ public class Main {
     }
 
     private static void pizzaSize() {
+        Order order = new Order();
+        Scanner myscanner = new Scanner(System.in);
+
+        boolean running = true;
+
+        do {
+            System.out.println("\n***PizzaSize***");
+            System.out.println("1) Small Pie--- $8.50");
+            System.out.println("2) Medium Pie--- $12.0");
+            System.out.println("3) Large Pie--- $16.50");
+            System.out.println("0) Back");
+            System.out.print("Select Your Pie Size! : ");
+
+            String pick = myscanner.nextLine().toUpperCase();
+
+            switch (pick) {
+                case "1":
+                    Pizza pizzaSize =   new Pizza(com.pluralsight.Size.SMALL);
+                    order.addPizza(pizzaSize);
+                    System.out.println("Added To Order: " + pizzaSize.getSize() + " " +pizzaSize.getPrice());
+                    break;
+            }
+        } while (running);
+
+
 
 
 
