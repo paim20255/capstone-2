@@ -4,10 +4,15 @@ import java.util.ArrayList;
 
 public class Pizza implements MenuItem{
     private Size size;
-    private ArrayList<RegularTopping> regularToppings = new ArrayList<>();
+    private ArrayList<RegularTopping> regularToppings;
 
     public Pizza(Size size) {
         this.size = size;
+        regularToppings = new ArrayList<>();
+    }
+
+    public Size getSize() {
+        return size;
     }
 
     public void addRegularTopping(RegularTopping regularToppings) {
