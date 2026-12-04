@@ -225,10 +225,23 @@ public class Main {
                 case "1":
                     Pizza pizzaSize =   new Pizza(com.pluralsight.Size.SMALL);
                     order.addPizza(pizzaSize);
-                    System.out.println("Added To Order: " + pizzaSize.getSize() + " " +pizzaSize.getPrice());
+                    System.out.println("Added To Order: " + pizzaSize.getSize() + " " + pizzaSize.getPrice());
                     break;
                 case "2":
                     Pizza pizzaSize1 = new Pizza(com.pluralsight.Size.MEDIUM);
+                    order.addPizza(pizzaSize1);
+                    System.out.println("Added To Order: " + pizzaSize1.getSize() + " " + pizzaSize1.getPrice());
+                    break;
+                case "3":
+                    Pizza pizzaSize2 = new Pizza(com.pluralsight.Size.LARGE);
+                    order.addPizza(pizzaSize2);
+                    System.out.println("Added To Order: " + pizzaSize2.getSize() + " " + pizzaSize2.getPrice());
+                    break;
+                case "0":
+                    running = false;
+                    break;
+                default:
+                    System.err.println("PICK A PIE SIZE PLEASE 1) Small / 2) Medium / 3) Large!!!");
             }
         } while (running);
 
